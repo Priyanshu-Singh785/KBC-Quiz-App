@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KBC</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="timer_format">Time Left: %1$ds</string>
+    <string name="time_up">Time\'s Up!</string>
+    <string name="loading">Loading...</string>
+    <string name="error_format">Error: %1$s</string>
+    <string name="quiz_over_format">Final Score: %1$d/%2$d</string>
+    <string name="quiz_over_congrats_format">Final Score: %1$d/%2$d\n\nCongratulations! You are a genius!</string>
+    <string name="next_question">Next Question</string>
+    <string name="restart">Restart</string>
+    <string name="logo_description">KBC Logo</string>
+</resources>
